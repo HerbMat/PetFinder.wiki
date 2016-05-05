@@ -43,7 +43,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
       "responseCode": 0,
       "status": "registered",
       "responseObject": {
-          ...
+          /* ... */
       }
   }
   ```
