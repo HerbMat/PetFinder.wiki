@@ -4,7 +4,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 
 ## Spis treści
 - [Użytkownicy](#użytkownicy)
-  - [Rejestracja](#rejestracja-użytkownika)
+  - [Rejestracja użytkownika](#rejestracja-użytkownika)
 - [Standardowe odpowiedzi](#standardowe-odpowiedzi)
   - [Ogólny format odpowiedzi](#ogólny-format-odpowiedzi)
 
