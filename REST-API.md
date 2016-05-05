@@ -11,7 +11,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 ## Użytkownicy
 
 ### Rejestracja użytkownika
-#### `POST` `/api/user/register`
+#### `POST` `/api/user`
 
 #### Parametry zapytania
 | Parametr         | Opis                          |
