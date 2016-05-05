@@ -110,3 +110,10 @@ Szczegóły dotyczące formatu odpowiedzi: [Ogólny format odpowiedzi](#ogólny-
     "requestObject": {}
 }
 ```
+
+| Parametr        | Opis                                                            |
+|-----------------|-----------------------------------------------------------------|
+| `message`       | Długa wiadomość opisująca wynik zapytania.                      |
+| `responseCode`  | Kod odpowiedzi. `0` dla sukcesu, pozostałe wartości dla błędów. |
+| `status`        | Krótki opis odpowiedzi.                                         |
+| `requestObject` | Obiekt przesłany w zapytaniu, o ile istnieje.                   |
