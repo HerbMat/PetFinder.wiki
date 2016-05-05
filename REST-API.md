@@ -2,15 +2,15 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 - `Content-Type: application/json`
 - `Accept: application/json`
 
-Usługi można testować korzystając z `curl`. Przykładowe zapytanie tworzące użytkownika:
-
-```bash
-curl -H 'Accept: application/json' -X POST --data 'login=uzytkownik&email=uzytkownik@email.com&password=mojehaslo&repeatPassword=mojehaslo' http://localhost:8080/api/user/register
-```
+## Spis treści
+- [Użytkownicy](#użytkownicy)
+  - [Rejestracja](#rejestracja-użytkownika)
+- [Standardowe odpowiedzi](#standardowe-odpowiedzi)
+  - [Ogólny format odpowiedzi](#ogólny-format-odpowiedzi)
 
 ## Użytkownicy
 
-### Rejestracja
+### Rejestracja użytkownika
 #### `POST` `/api/user/register`
 
 #### Parametry zapytania
