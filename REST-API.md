@@ -7,7 +7,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 Usługi można testować korzystając z `curl`. Przykładowe zapytanie tworzące użytkownika:
 
 ```bash
-curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST --data 'login=uzytkownik&email=uzytkownik@email.com&password=mojehaslo&repeatPassword=mojehaslo http://localhost:8080/api/user/register
+curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST --data 'login=uzytkownik&email=uzytkownik@email.com&password=mojehaslo&repeatPassword=mojehaslo' http://localhost:8080/api/user/register
 ```
 
 ## Użytkownicy
@@ -15,7 +15,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
 ### Rejestracja
 #### `POST` `/api/user/register`
 
-#### Parametry zapytania
+##### Parametry zapytania
 | Parametr         | Opis                          |
 |------------------|-------------------------------|
 | `login`          | Login użytkownika             |
@@ -23,7 +23,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
 | `password`       | Hasło użytkownika             |
 | `repeatPassword` | Powtórzenie hasła użytkownika |
 
-#### Przykładowe ciało zapytania
+##### Przykładowe ciało zapytania
 ```json
 {
     "login": "login_uzytkownika",
@@ -33,13 +33,12 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
 }
 ```
 
-#### Odpowiedzi
-##### Sukces
+##### Odpowiedzi
+
 - **Utworzono użytkownika**
 
   HTTP `201 Created` `{"status": "registered"}`
 
-##### Porażka
 - **Nieprawidłowy format adresu email**
 
   HTTP `400 Bad Request` `{"status": "invalid email"}`
