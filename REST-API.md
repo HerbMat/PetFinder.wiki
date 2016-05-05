@@ -35,20 +35,88 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
 
 - **Utworzono użytkownika**
 
-  HTTP `201 Created` `{"status": "registered"}`
+  HTTP `201 Created` 
+
+  ```json
+  {
+      "message": "",
+      "responseCode": 0,
+      "status": "registered",
+      "responseObject": {
+          ...
+      }
+  }
+  ```
 
 - **Nieprawidłowy format adresu email**
 
-  HTTP `400 Bad Request` `{"status": "invalid email"}`
+  HTTP `400 Bad Request`
+
+  ```json
+  {
+      "message": "Given email address is invalid.",
+      "responseCode": 1,
+      "status": "invalid email",
+      "responseObject": {
+          ...
+      }
+  }
+  ```
 
 - **Podany login istnieje w bazie danych**
 
-  HTTP `400 Bad Request` `{"status": "login exists"}`
+  HTTP `400 Bad Request`
+
+  ```json
+  {
+      "message": "User '...' already exists.",
+      "responseCode": 2,
+      "status": "login exists",
+      "responseObject": {
+          ...
+      }
+  }
+  ```
 
 - **Podany email istnieje w bazie danych**
 
-  HTTP `400 Bad Request` `{"status": "email exists"}`
+  HTTP `400 Bad Request`
+
+  ```json
+  {
+      "message": "Email '...' is already used.",
+      "responseCode": 3,
+      "status": "email exists",
+      "responseObject": {
+          ...
+      }
+  }
+  ```
 
 - **Hasła nie zgadzają się**
 
-  HTTP `400 Bad Request` `{"status": "passwords does not match"}`
+  HTTP `400 Bad Request`
+
+  ```json
+  {
+      "message": "Passwords does not match.",
+      "responseCode": 4,
+      "status": "passwords does not match",
+      "responseObject": {
+          ...
+      }
+  }
+  ```
+
+# Standardowe odpowiedzi
+## Ogólny format odpowiedzi
+```json
+{
+    "message": "",            // Długi opis odpowiedzi (najczęściej wiadomość wyjątku)
+    "responseCode": 0,        // Kod odpowiedzi (0 dla sukcesu, > 0 dla błędów)
+    "status": "some status",  // Krótki opis statusu odpowiedzi
+    "requestObject": {        // Obiekt przekazany w zapytaniu
+        ...
+    }
+}
+```
