@@ -8,10 +8,10 @@ Usługi można testować korzystając z `curl`. Przykładowe zapytanie tworzące
 curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST --data 'login=uzytkownik&email=uzytkownik@email.com&password=mojehaslo&repeatPassword=mojehaslo' http://localhost:8080/api/user/register
 ```
 
-# Użytkownicy
+## Użytkownicy
 
-## Rejestracja
-### `POST` `/api/user/register`
+### Rejestracja
+#### `POST` `/api/user/register`
 
 #### Parametry zapytania
 | Parametr         | Opis                          |
@@ -33,6 +33,8 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
 
 #### Odpowiedzi
 
+Szczegóły dotyczące formatu odpowiedzi: [Ogólny format odpowiedzi](#ogólny-format-odpowiedzi).
+
 - **Utworzono użytkownika**
 
   HTTP `201 Created` 
@@ -42,9 +44,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
       "message": "",
       "responseCode": 0,
       "status": "registered",
-      "responseObject": {
-          /* ... */
-      }
+      "responseObject": {}
   }
   ```
 
@@ -57,9 +57,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
       "message": "Given email address is invalid.",
       "responseCode": 1,
       "status": "invalid email",
-      "responseObject": {
-          ...
-      }
+      "responseObject": {}
   }
   ```
 
@@ -72,9 +70,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
       "message": "User '...' already exists.",
       "responseCode": 2,
       "status": "login exists",
-      "responseObject": {
-          ...
-      }
+      "responseObject": {}
   }
   ```
 
@@ -87,9 +83,7 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
       "message": "Email '...' is already used.",
       "responseCode": 3,
       "status": "email exists",
-      "responseObject": {
-          ...
-      }
+      "responseObject": {}
   }
   ```
 
@@ -102,21 +96,17 @@ curl -H 'Content-Type: application/json' -H 'Accept: application/json' -X POST -
       "message": "Passwords does not match.",
       "responseCode": 4,
       "status": "passwords does not match",
-      "responseObject": {
-          ...
-      }
+      "responseObject": {}
   }
   ```
 
-# Standardowe odpowiedzi
-## Ogólny format odpowiedzi
+## Standardowe odpowiedzi
+### Ogólny format odpowiedzi
 ```json
 {
-    "message": "",            // Długi opis odpowiedzi (najczęściej wiadomość wyjątku)
-    "responseCode": 0,        // Kod odpowiedzi (0 dla sukcesu, > 0 dla błędów)
-    "status": "some status",  // Krótki opis statusu odpowiedzi
-    "requestObject": {        // Obiekt przekazany w zapytaniu
-        ...
-    }
+    "message": "",
+    "responseCode": 0,
+    "status": "some status",
+    "requestObject": {}
 }
 ```
