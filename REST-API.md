@@ -7,7 +7,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację.
 ### Rejestracja
 #### `POST` `/api/user/register`
 
-##### Parametry zapytania `POST`
+#### Parametry zapytania
 | Parametr         | Opis                          |
 |------------------|-------------------------------|
 | `login`          | Login użytkownika             |
@@ -15,7 +15,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację.
 | `password`       | Hasło użytkownika             |
 | `repeatPassword` | Powtórzenie hasła użytkownika |
 
-##### Przykładowe ciało zapytania
+#### Przykładowe ciało zapytania
 ```json
 {
     "login": "login_uzytkownika",
@@ -25,25 +25,25 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację.
 }
 ```
 
-##### Odpowiedzi
-###### Sukces
-- Utworzono użytkownika
+#### Odpowiedzi
+##### Sukces
+- **Utworzono użytkownika**
 
   HTTP `201 Created` `{"status": "registered"}`
 
-###### Porażka
-- Nieprawidłowy format adresu email
+##### Porażka
+- **Nieprawidłowy format adresu email**
 
   HTTP `400 Bad Request` `{"status": "invalid email"}`
 
-- Podany login istnieje w bazie danych
+- **Podany login istnieje w bazie danych**
 
   HTTP `400 Bad Request` `{"status": "login exists"}`
 
-- Podany email istnieje w bazie danych
+- **Podany email istnieje w bazie danych**
 
   HTTP `400 Bad Request` `{"status": "email exists"}`
 
-- Hasła nie zgadzają się
+- **Hasła nie zgadzają się**
 
   HTTP `400 Bad Request` `{"status": "passwords does not match"}`
