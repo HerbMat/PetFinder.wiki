@@ -114,7 +114,7 @@ Szczegóły dotyczące formatu odpowiedzi: [Ogólny format odpowiedzi](#ogólny-
 | `page`   | Strona wyników (opcjonalnie)  |
 
 #### Odpowiedzi
-Jako odpowiedź otrzymujemy listę 20 ogłoszeń z danej strony wyników w formacie **JSON** (pola obiektów zgodne z modelem `com.petfinder.domain.Advertisement`).
+Jako odpowiedź otrzymujemy listę 20 ogłoszeń z danej strony wyników w formacie **JSON** (pola obiektów zgodne z modelem `com.petfinder.domain.Advertisement`) z kodem statusu HTTP `200 OK`.
 
 ## Standardowe odpowiedzi
 ### Ogólny format odpowiedzi
