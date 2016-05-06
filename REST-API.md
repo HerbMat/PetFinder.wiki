@@ -6,7 +6,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 - [Użytkownicy](#użytkownicy)
   - [Rejestracja użytkownika](#rejestracja-użytkownika)
 - [Ogłoszenia](#ogłoszenia)
-  - [Lista ostatnich ogłoszeń][#lista-ostatnich-ogłoszeń]
+  - [Lista ostatnich ogłoszeń](#lista-ostatnich-ogłoszeń)
 - [Standardowe odpowiedzi](#standardowe-odpowiedzi)
   - [Ogólny format odpowiedzi](#ogólny-format-odpowiedzi)
 
