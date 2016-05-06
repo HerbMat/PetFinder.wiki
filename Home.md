@@ -20,7 +20,7 @@ GRANT ALL PRIVILEGES ON petfinder TO pf;
 Aplikację można uruchomić na dwa sposoby.
 
 #### Uruchamianie bez kontenera
-Korzystamy z serwera wbudowanego w Spring Boot. Aby z niego skorzystać należy stworzyć paczkę `jar`, zamiast domyślnego `war`.
+Korzystamy z serwera wbudowanego w **Spring Boot**. Aby z niego skorzystać należy stworzyć paczkę `jar`, zamiast domyślnego `war`.
 
 Jeśli pakujemy korzystając z Mavena, możemy to zrobić zmieniając w pliku `pom.xml` (9 linia):
 
