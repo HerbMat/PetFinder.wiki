@@ -34,5 +34,7 @@ na
     <packaging>jar</packaging>
 ```
 
+Aplikację uruchamiamy poprzez stworzony plik `jar`.
+
 #### Uruchamianie z kontenerem Tomcat
 Aby uruchomić aplikację w kontenerze **Tomcat** (preferowana wersja `8.0.33`), należy nie zmieniać typu pakowania (zostawiamy `war`) i uruchamiamy plik wynikowy `war` w kontenerze Tomcat.
