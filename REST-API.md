@@ -5,6 +5,8 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 ## Spis treści
 - [Użytkownicy](#użytkownicy)
   - [Rejestracja użytkownika](#rejestracja-użytkownika)
+- [Ogłoszenia](#ogłoszenia)
+  - [Lista ostatnich ogłoszeń][#lista-ostatnich-ogłoszeń]
 - [Standardowe odpowiedzi](#standardowe-odpowiedzi)
   - [Ogólny format odpowiedzi](#ogólny-format-odpowiedzi)
 
@@ -13,7 +15,7 @@ Tutaj znajdziesz opis usług REST API udostępnianych przez aplikację. Wszystki
 ### Rejestracja użytkownika
 #### `POST` `/api/user`
 
-#### Parametry zapytania
+#### Parametry `POST` zapytania
 | Parametr         | Opis                          |
 |------------------|-------------------------------|
 | `login`          | Login użytkownika             |
@@ -99,6 +101,20 @@ Szczegóły dotyczące formatu odpowiedzi: [Ogólny format odpowiedzi](#ogólny-
       "responseObject": {}
   }
   ```
+
+## Ogłoszenia
+
+### Lista ostatnich ogłoszeń
+#### `/api/advertisement/latest`
+#### `/api/advertisement/latest/{page}`
+
+#### Parametry URI zapytania
+| Parametr | Opis                          |
+|----------|-------------------------------|
+| `page`   | Strona wyników (opcjonalnie)  |
+
+#### Odpowiedzi
+Jako odpowiedź otrzymujemy listę 20 ogłoszeń z danej strony wyników w formacie **JSON** (pola obiektów zgodne z modelem `com.petfinder.domain.Advertisement`).
 
 ## Standardowe odpowiedzi
 ### Ogólny format odpowiedzi
