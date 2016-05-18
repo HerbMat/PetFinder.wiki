@@ -6,7 +6,11 @@
     - [Uruchamianie z kontenerem Tomcat](#uruchamianie-z-kontenerem-tomcat)
 
 ## Konfiguracja
-
+## CSS i Javascript
+Do cssa i javascriptu korzystamy z menadżera paczek o nazwie bower. Aby zainstalować paczki musicie zainstalować bowera i uruchomić następującą komendę:
+```
+bower install
+```
 ### Konfiguracja bazy danych
 Korzystamy z bazy danych **PostgreSQL**. Konieczne jest utworzenie bazy danych oraz użytkownika z odpowiednimi przywilejami:
 
